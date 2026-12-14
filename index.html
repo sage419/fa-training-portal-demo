@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FA 교육 포털 (시연용)</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#1d2433;--sub:#5b667a;--line:#e3e8f0;--brand:#1f4fd8;--brand-soft:#e8eefc;--accent:#0f9d6b}
+@media (prefers-color-scheme:dark){:root{--bg:#0f141d;--card:#171e2b;--ink:#e8edf6;--sub:#9aa6bb;--line:#263042;--brand:#7aa2ff;--brand-soft:#1b2744;--accent:#3ccf99}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.6}
+header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.bar{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:800;letter-spacing:-.02em}.logo span{color:var(--brand)}
+nav a{margin-left:20px;color:var(--sub);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--ink)}
+.hero{padding:56px 0 36px}
+.badge{display:inline-block;background:var(--brand-soft);color:var(--brand);font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px}
+h1{font-size:clamp(26px,4.6vw,40px);margin:14px 0 10px;letter-spacing:-.03em;line-height:1.25}
+.lead{color:var(--sub);max-width:640px;margin:0 0 24px;font-size:17px}
+.btn{display:inline-block;border:0;background:var(--brand);color:#fff;font-size:16px;font-weight:700;padding:13px 22px;border-radius:12px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--brand);border:1px solid var(--brand);margin-left:8px;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;padding-bottom:40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--sub);font-size:15px}
+.tag{font-size:12px;color:var(--accent);font-weight:700;margin-bottom:8px}
+h2{font-size:20px;margin:8px 0 14px}
+.list{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 22px;margin-bottom:40px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.row:last-child{border-bottom:0}.row span:last-child{color:var(--sub);white-space:nowrap}
+footer{color:var(--sub);font-size:13px;padding:28px 0 60px;border-top:1px solid var(--line)}
+@media (max-width:560px){nav{display:none}.btn.ghost{margin:10px 0 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="logo">인카금융서비스 <span>FA 교육 포털</span></div>
+  <nav><a href="#trainer">AI 롤플레이</a><a href="#materials">교육 자료</a><a href="#notice">공지사항</a></nav>
+</div></header>
+
+<main class="wrap">
+  <section class="hero" id="trainer">
+    <span class="badge">시연용 페이지</span>
+    <h1>설계사 응대, 실전 전에<br>AI 고객과 먼저 연습해 보세요</h1>
+    <p class="lead">첫 연락부터 거절 대응, 대면 상담까지 14개 상황을 채팅과 전화로 연습하고, 끝나면 점수와 피드백을 바로 확인할 수 있어요.</p>
+    <button class="btn" id="open-chat" type="button">AI 롤플레이 시작하기</button>
+    <a class="btn ghost" href="tel:07086552754">전화로 연습하기 · 070-8655-2754</a>
+  </section>
+
+  <section class="grid" aria-label="연습 구성">
+    <div class="card"><div class="tag">STEP 1</div><h3>상황 고르기</h3><p>첫 연락·약속 잡기, 거절 대응, 의심·불만 대응, 대면 상담 중에서 골라요.</p></div>
+    <div class="card"><div class="tag">STEP 2</div><h3>AI 고객과 대화</h3><p>안내에 나온 숫자를 입력하면 AI 고객이 먼저 말을 걸어요. 막히면 "힌트"를 입력하세요.</p></div>
+    <div class="card"><div class="tag">STEP 3</div><h3>결과·피드백 확인</h3><p>"종료"를 입력하면 점수와 잘한 점, 보완할 점, 추천 화법이 나와요.</p></div>
+  </section>
+
+  <section id="materials">
+    <h2>교육 자료</h2>
+    <div class="list">
+      <div class="row"><span>1차 TA 표준 화법</span><span>첫 연락</span></div>
+      <div class="row"><span>이관 동의서 안내 가이드</span><span>의심·불만 대응</span></div>
+      <div class="row"><span>거절 처리 화법 모음</span><span>거절 대응</span></div>
+      <div class="row"><span>대면 1차 미팅 · 보장분석 PT</span><span>대면 상담</span></div>
+    </div>
+  </section>
+
+  <section id="notice">
+    <h2>공지사항</h2>
+    <div class="list">
+      <div class="row"><span>AI 롤플레이 트레이너 시범 운영 안내</span><span>12/17</span></div>
+      <div class="row"><span>연습 기록 시트 확인 방법</span><span>12/15</span></div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">시연용으로 만든 페이지이며 실제 서비스가 아닙니다. 화면 오른쪽 아래 채팅 버튼으로도 연습을 시작할 수 있어요.</div></footer>
+
+<script>
+(function(){var w=window;if(w.ChannelIO){return;}var ch=function(){ch.c(arguments);};ch.q=[];ch.c=function(args){ch.q.push(args);};w.ChannelIO=ch;function l(){if(w.ChannelIOInitialized){return;}w.ChannelIOInitialized=true;var s=document.createElement("script");s.type="text/javascript";s.async=true;s.src="https://cdn.channel.io/plugin/ch-plugin-web.js";var x=document.getElementsByTagName("script")[0];if(x.parentNode){x.parentNode.insertBefore(s,x);}}if(document.readyState==="complete"){l();}else{w.addEventListener("DOMContentLoaded",l);w.addEventListener("load",l);}})();
+ChannelIO('boot',{"pluginKey":"73a50d74-699d-4d4d-9859-dc591494c9f2"});
+document.getElementById('open-chat').addEventListener('click',function(){try{ChannelIO('showMessenger');}catch(e){}});
+</script>
+</body>
+</html>
