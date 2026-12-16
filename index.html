@@ -6,8 +6,8 @@
 <title>FA 교육 포털 (시연용)</title>
 <meta name="robots" content="noindex,nofollow">
 <style>
-:root{--bg:#f4f6fa;--card:#fff;--ink:#1d2433;--sub:#5b667a;--line:#e3e8f0;--brand:#1f4fd8;--brand-soft:#e8eefc;--accent:#0f9d6b}
-@media (prefers-color-scheme:dark){:root{--bg:#0f141d;--card:#171e2b;--ink:#e8edf6;--sub:#9aa6bb;--line:#263042;--brand:#7aa2ff;--brand-soft:#1b2744;--accent:#3ccf99}}
+:root{--bg:#f4f6fa;--card:#fff;--ink:#1d2433;--sub:#5b667a;--line:#e3e8f0;--brand:#1f4fd8;--brand-soft:#e8eefc;--accent:#0b7350;--on:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f141d;--card:#171e2b;--ink:#e8edf6;--sub:#9aa6bb;--line:#263042;--brand:#7aa2ff;--brand-soft:#1b2744;--accent:#3ccf99;--on:#0f141d}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.6}
 header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
@@ -20,24 +20,49 @@ nav a:hover{color:var(--ink)}
 .badge{display:inline-block;background:var(--brand-soft);color:var(--brand);font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px}
 h1{font-size:clamp(26px,4.6vw,40px);margin:14px 0 10px;letter-spacing:-.03em;line-height:1.25}
 .lead{color:var(--sub);max-width:640px;margin:0 0 24px;font-size:17px}
-.btn{display:inline-block;border:0;background:var(--brand);color:#fff;font-size:16px;font-weight:700;padding:13px 22px;border-radius:12px;cursor:pointer}
+.btn{display:inline-block;border:0;background:var(--brand);color:var(--on);font-size:16px;font-weight:700;padding:13px 22px;border-radius:12px;cursor:pointer}
 .btn.ghost{background:transparent;color:var(--brand);border:1px solid var(--brand);margin-left:8px;text-decoration:none}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;padding-bottom:40px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
 .card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--sub);font-size:15px}
-.tag{font-size:12px;color:var(--accent);font-weight:700;margin-bottom:8px}
+.tag{font-size:13px;color:var(--accent);font-weight:700;margin-bottom:8px}
 h2{font-size:20px;margin:8px 0 14px}
 .list{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 22px;margin-bottom:40px}
-.row{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
-.row:last-child{border-bottom:0}.row span:last-child{color:var(--sub);white-space:nowrap}
 footer{color:var(--sub);font-size:13px;padding:28px 0 60px;border-top:1px solid var(--line)}
 @media (max-width:560px){nav{display:none}.btn.ghost{margin:10px 0 0}}
+section[id],[id].scn{scroll-margin-top:76px}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+h1,h2,h3,p,dd,li{word-break:keep-all}
+button{font-family:inherit}
+.btn.line{background:transparent;color:var(--brand);border:1px solid var(--brand)}
+.more{display:inline-block;padding:12px 4px;margin-left:12px;color:var(--brand);font-weight:700;text-underline-offset:4px}
+.guide{margin:0 0 16px;color:var(--sub);font-size:15px}.guide b{color:var(--ink)}
+.num{flex:none;min-width:36px;height:32px;display:grid;place-items:center;border-radius:8px;background:var(--brand-soft);color:var(--brand);font-weight:700}
+dl{margin:0}dt{font-weight:700}dd{margin:2px 0 12px}
+.act{padding-top:12px;border-top:1px solid var(--line)}.act p{margin:0 0 10px;color:var(--sub)}.act b{color:var(--ink)}
+.acts{display:flex;flex-wrap:wrap;gap:8px}.acts .btn{font-size:15px;padding:11px 18px;text-decoration:none;text-align:center}.acts span{font-weight:500;white-space:nowrap}
+.copy{display:none}@media (hover:hover) and (pointer:fine) and (min-width:641px){.copy{display:inline-block}}
+@media (max-width:560px){.more{display:block;margin:4px 0 0;padding:10px 0}.hero{padding:32px 0 24px}.call{flex:1}}
+.grp{display:grid;grid-template-columns:200px 1fr;gap:0 16px;border-bottom:1px solid var(--line)}.grp:last-child{border-bottom:0}
+.grp h3{margin:0;padding:14px 0;font-size:16px}
+.scn{border-bottom:1px solid var(--line)}.scn:last-child{border-bottom:0}
+.scn summary{display:flex;align-items:center;gap:12px;padding:11px 0;cursor:pointer;list-style:none;font-size:16px}
+.scn summary::-webkit-details-marker{display:none}
+.scn summary::after{content:"";width:8px;height:8px;margin:0 6px 4px auto;border:solid var(--sub);border-width:0 2px 2px 0;transform:rotate(45deg);flex:none}
+.scn[open] summary::after{transform:rotate(225deg);margin-bottom:-4px}
+.scn summary:hover .ttl,.scn[open] .ttl{color:var(--brand)}.scn[open] .ttl{font-weight:700}
+.set{margin:2px 0 16px 48px;padding:16px 18px;background:var(--bg);border-radius:12px;font-size:15px}
+@media (max-width:640px){.grp{grid-template-columns:1fr}.grp h3{padding-bottom:4px}.set{margin-left:0}}
+.act p{margin:0}
+.how{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding-bottom:40px}.how h2{margin:0 0 8px;font-size:18px}
+.how ol{margin:0;padding-left:20px}.how li{padding:4px 0}.how li::marker{color:var(--brand);font-weight:700}
+@media (max-width:640px){.how{grid-template-columns:1fr;gap:12px;padding-bottom:28px}.how .card{padding:18px}}
 </style>
 </head>
 <body>
 <header><div class="wrap bar">
   <div class="logo">인카금융서비스 <span>FA 교육 포털</span></div>
-  <nav><a href="#trainer">AI 롤플레이</a><a href="#materials">교육 자료</a><a href="#notice">공지사항</a></nav>
+  <nav><a href="#trainer">AI 롤플레이</a><a href="#scenarios">전화 연습 시나리오</a></nav>
 </div></header>
 
 <main class="wrap">
@@ -47,29 +72,41 @@ footer{color:var(--sub);font-size:13px;padding:28px 0 60px;border-top:1px solid 
     <p class="lead">첫 연락부터 거절 대응, 대면 상담까지 14개 상황을 채팅과 전화로 연습하고, 끝나면 점수와 피드백을 바로 확인할 수 있어요.</p>
     <button class="btn" id="open-chat" type="button">AI 롤플레이 시작하기</button>
     <a class="btn ghost" href="tel:07086552754">전화로 연습하기 · 070-8655-2754</a>
+    <a class="more" href="#scenarios">시나리오 먼저 보기</a>
   </section>
-
-  <section class="grid" aria-label="연습 구성">
-    <div class="card"><div class="tag">STEP 1</div><h3>상황 고르기</h3><p>첫 연락·약속 잡기, 거절 대응, 의심·불만 대응, 대면 상담 중에서 골라요.</p></div>
-    <div class="card"><div class="tag">STEP 2</div><h3>AI 고객과 대화</h3><p>안내에 나온 숫자를 입력하면 AI 고객이 먼저 말을 걸어요. 막히면 "힌트"를 입력하세요.</p></div>
-    <div class="card"><div class="tag">STEP 3</div><h3>결과·피드백 확인</h3><p>"종료"를 입력하면 점수와 잘한 점, 보완할 점, 추천 화법이 나와요.</p></div>
+  <section class="how" aria-label="연습 방법">
+    <div class="card"><h2>📞 전화로 연습하기</h2><ol><li><b>시나리오 번호 고르기</b></li><li><b>AI 고객과 통화</b></li><li><b>문자로 피드백 받기</b></li></ol></div>
+    <div class="card"><h2>💬 채팅으로 연습하기</h2><ol><li><b>상황 고르기</b></li><li><b>AI 고객과 대화</b></li><li><b>결과·피드백 확인</b></li></ol></div>
   </section>
-
-  <section id="materials">
-    <h2>교육 자료</h2>
+  <section id="scenarios">
+    <h2>전화 연습 시나리오</h2>
+    <p class="guide">번호를 누르면 고객·상황·목표를 미리 볼 수 있어요. 통화 중에는 "힌트", "종료"를 말할 수 있어요.</p>
     <div class="list">
-      <div class="row"><span>1차 TA 표준 화법</span><span>첫 연락</span></div>
-      <div class="row"><span>이관 동의서 안내 가이드</span><span>의심·불만 대응</span></div>
-      <div class="row"><span>거절 처리 화법 모음</span><span>거절 대응</span></div>
-      <div class="row"><span>대면 1차 미팅 · 보장분석 PT</span><span>대면 상담</span></div>
-    </div>
-  </section>
-
-  <section id="notice">
-    <h2>공지사항</h2>
-    <div class="list">
-      <div class="row"><span>AI 롤플레이 트레이너 시범 운영 안내</span><span>12/17</span></div>
-      <div class="row"><span>연습 기록 시트 확인 방법</span><span>12/15</span></div>
+      <div class="grp"><h3><span aria-hidden="true">📞</span> 첫 연락 · 약속 잡기</h3><div>
+        <details class="scn" name="scn" id="1"><summary><span class="num">1</span><span class="ttl">1차 TA (기본 접근)</span></summary><div class="set"><dl><dt>👤 고객</dt><dd>박○○ · 40대 남성 · 회사원</dd><dt>💬 상황</dt><dd>기존 담당자가 퇴사해 새 담당자로 배정된 뒤 처음 거는 전화입니다. 고객은 본사 해피콜을 받았지만 기억하지 못하고, 모르는 번호라 보험 권유 전화일까 경계합니다.</dd><dt>🎯 목표</dt><dd>설계사가 요일·시간·장소를 먼저 제안해 방문 약속(이관 동의서 서명)을 잡기</dd></dl><div class="act"><p>전화가 연결되면 <b>"1번"</b>이라고 말씀해 주세요.</p></div></div></details>
+        <details class="scn" name="scn" id="2"><summary><span class="num">2</span><span class="ttl">부재 후 콜백</span></summary><div class="set"><dl><dt>👤 고객</dt><dd>송○○ · 60대 남성 · 경기 외곽 거주</dd><dt>💬 상황</dt><dd>이틀 전 설계사가 두 번 전화했지만 받지 못했고, 고객이 먼저 다시 걸었습니다. 외출 중이라 길게 통화할 수 없습니다.</dd><dt>🎯 목표</dt><dd>설계사가 요일·시간·장소를 먼저 제안해 방문 약속(이관 동의서 서명)을 잡기</dd></dl><div class="act"><p>전화가 연결되면 <b>"2번"</b>이라고 말씀해 주세요.</p></div></div></details>
+        <details class="scn" name="scn" id="3"><summary><span class="num">3</span><span class="ttl">일정·장소 조율</span></summary><div class="set"><dl><dt>👤 고객</dt><dd>장○○ · 50대 여성 · 식당 직원</dd><dt>💬 상황</dt><dd>식당에서 일해 시간을 마음대로 쓰기 어렵고, 집으로 오는 건 꺼리며 근처에 카페도 없습니다.</dd><dt>🎯 목표</dt><dd>설계사가 요일·시간·장소를 먼저 제안해 방문 약속(이관 동의서 서명)을 잡기</dd></dl><div class="act"><p>전화가 연결되면 <b>"3번"</b>이라고 말씀해 주세요.</p></div></div></details>
+      </div></div>
+      <div class="grp"><h3><span aria-hidden="true">🙅</span> 거절 대응</h3><div>
+        <details class="scn" name="scn" id="4"><summary><span class="num">4</span><span class="ttl">보험 가입 안 해요!</span></summary><div class="set"><dl><dt>👤 고객</dt><dd>이○○ · 50대 여성 · 미용실 운영</dd><dt>💬 상황</dt><dd>전화를 받자마자 가입 권유 전화로 오해하고 단호하게 거절합니다.</dd><dt>🎯 목표</dt><dd>설계사가 요일·시간·장소를 먼저 제안해 방문 약속(이관 동의서 서명)을 잡기</dd></dl><div class="act"><p>전화가 연결되면 <b>"4번"</b>이라고 말씀해 주세요.</p></div></div></details>
+        <details class="scn" name="scn" id="5"><summary><span class="num">5</span><span class="ttl">지인 설계사 있어요</span></summary><div class="set"><dl><dt>👤 고객</dt><dd>최○○ · 40대 남성</dd><dt>💬 상황</dt><dd>아는 설계사가 있으니 따로 담당자가 필요 없다고 합니다.</dd><dt>🎯 목표</dt><dd>설계사가 요일·시간·장소를 먼저 제안해 방문 약속(이관 동의서 서명)을 잡기</dd></dl><div class="act"><p>전화가 연결되면 <b>"5번"</b>이라고 말씀해 주세요.</p></div></div></details>
+        <details class="scn" name="scn" id="6"><summary><span class="num">6</span><span class="ttl">굳이 만나야 해요?</span></summary><div class="set"><dl><dt>👤 고객</dt><dd>정○○ · 30대 직장인</dd><dt>💬 상황</dt><dd>담당자 변경은 이해하지만 직접 만나 서명하는 것을 번거로워하고 온라인으로 처리하길 원합니다.</dd><dt>🎯 목표</dt><dd>설계사가 요일·시간·장소를 먼저 제안해 방문 약속(이관 동의서 서명)을 잡기</dd></dl><div class="act"><p>전화가 연결되면 <b>"6번"</b>이라고 말씀해 주세요.</p></div></div></details>
+        <details class="scn" name="scn" id="7"><summary><span class="num">7</span><span class="ttl">지금 너무 바빠요</span></summary><div class="set"><dl><dt>👤 고객</dt><dd>김○○ · 40대 자영업자</dd><dt>💬 상황</dt><dd>가게 일로 바빠 통화를 미루고 '그냥 안 하면 안 되냐'고 합니다.</dd><dt>🎯 목표</dt><dd>설계사가 요일·시간·장소를 먼저 제안해 방문 약속(이관 동의서 서명)을 잡기</dd></dl><div class="act"><p>전화가 연결되면 <b>"7번"</b>이라고 말씀해 주세요.</p></div></div></details>
+        <details class="scn" name="scn" id="8"><summary><span class="num">8</span><span class="ttl">문자로 보내 주세요</span></summary><div class="set"><dl><dt>👤 고객</dt><dd>윤○○ · 30대 여성 · 주부</dd><dt>💬 상황</dt><dd>아이를 돌보느라 통화가 어렵다며 문자로만 받겠다고 합니다.</dd><dt>🎯 목표</dt><dd>설계사가 요일·시간·장소를 먼저 제안해 방문 약속(이관 동의서 서명)을 잡기</dd></dl><div class="act"><p>전화가 연결되면 <b>"8번"</b>이라고 말씀해 주세요.</p></div></div></details>
+        <details class="scn" name="scn" id="9"><summary><span class="num">9</span><span class="ttl">저 알아서 할 수 있어요</span></summary><div class="set"><dl><dt>👤 고객</dt><dd>문○○ · 30대 후반 남성 · IT회사 직장인</dd><dt>💬 상황</dt><dd>보험 앱으로 다 확인하니 담당자가 필요 없다고 합니다.</dd><dt>🎯 목표</dt><dd>설계사가 요일·시간·장소를 먼저 제안해 방문 약속(이관 동의서 서명)을 잡기</dd></dl><div class="act"><p>전화가 연결되면 <b>"9번"</b>이라고 말씀해 주세요.</p></div></div></details>
+      </div></div>
+      <div class="grp"><h3><span aria-hidden="true">❓</span> 의심 · 불만 대응</h3><div>
+        <details class="scn" name="scn" id="10"><summary><span class="num">10</span><span class="ttl">이관 동의서 처음이에요</span></summary><div class="set"><dl><dt>👤 고객</dt><dd>한○○ · 60대 여성</dd><dt>💬 상황</dt><dd>'이관 동의서'라는 말을 처음 들어 사기 전화를 의심합니다. 전화로 개인정보를 요구하면 바로 끊습니다.</dd><dt>🎯 목표</dt><dd>설계사가 요일·시간·장소를 먼저 제안해 방문 약속(이관 동의서 서명)을 잡기</dd></dl><div class="act"><p>전화가 연결되면 <b>"10번"</b>이라고 말씀해 주세요.</p></div></div></details>
+        <details class="scn" name="scn" id="11"><summary><span class="num">11</span><span class="ttl">안 하면 피해 있나요?</span></summary><div class="set"><dl><dt>👤 고객</dt><dd>오○○ · 50대 남성</dd><dt>💬 상황</dt><dd>이관 동의서를 안 하면 보험에 문제가 생기는지, 강제인지 묻습니다.</dd><dt>🎯 목표</dt><dd>설계사가 요일·시간·장소를 먼저 제안해 방문 약속(이관 동의서 서명)을 잡기</dd></dl><div class="act"><p>전화가 연결되면 <b>"11번"</b>이라고 말씀해 주세요.</p></div></div></details>
+        <details class="scn" name="scn" id="12"><summary><span class="num">12</span><span class="ttl">담당자가 또 바뀌었어요?</span></summary><div class="set"><dl><dt>👤 고객</dt><dd>남○○ · 50대 남성</dd><dt>💬 상황</dt><dd>담당자가 자주 바뀌었는데 그동안 관리를 못 받아 화가 나 있습니다.</dd><dt>🎯 목표</dt><dd>설계사가 요일·시간·장소를 먼저 제안해 방문 약속(이관 동의서 서명)을 잡기</dd></dl><div class="act"><p>전화가 연결되면 <b>"12번"</b>이라고 말씀해 주세요.</p></div></div></details>
+      </div></div>
+      <div class="grp"><h3><span aria-hidden="true">🤝</span> 대면 상담</h3><div>
+        <details class="scn" name="scn" id="13"><summary><span class="num">13</span><span class="ttl">대면 1차 미팅</span></summary><div class="set"><dl><dt>👤 고객</dt><dd>박○○ · 40대 남성</dd><dt>💬 상황</dt><dd>전화로 약속을 잡은 고객을 카페에서 처음 만났습니다. 고객은 서명만 하고 가려 합니다.</dd><dt>🎯 목표</dt><dd>이관 동의서를 받고 질문으로 니즈(미청구 등)를 찾은 뒤, 다음 보장분석 약속을 설계사 일정으로 잡기</dd></dl><div class="act"><p>전화가 연결되면 <b>"13번"</b>이라고 말씀해 주세요.</p></div></div></details>
+        <details class="scn" name="scn" id="14"><summary><span class="num">14</span><span class="ttl">대면 보장분석 PT</span></summary><div class="set"><dl><dt>👤 고객</dt><dd>이○○ · 50대 여성</dd><dt>💬 상황</dt><dd>1차 미팅 후 보장분석표를 들고 다시 만났습니다. 고객은 보험을 잘 들어 놓았다고 생각합니다.</dd><dt>🎯 목표</dt><dd>질문으로 고객이 보장 공백을 스스로 인정하게 하고, 비교안 제안 약속을 설계사가 날짜로 잡기</dd></dl><div class="act"><p>전화가 연결되면 <b>"14번"</b>이라고 말씀해 주세요.</p></div></div></details>
+      </div></div>
+      <div class="grp"><h3><span aria-hidden="true">🎲</span> 랜덤</h3><div>
+        <details class="scn" name="scn" id="15"><summary><span class="num">15</span><span class="ttl">시나리오 하나를 골라 시작</span></summary><div class="set"><dl><dt>🎲 랜덤</dt><dd>1번부터 14번 중 하나를 트레이너가 골라 시작합니다.</dd></dl><div class="act"><p>전화가 연결되면 <b>"15번"</b>이라고 말씀해 주세요.</p></div></div></details>
+      </div></div>
     </div>
   </section>
 </main>
